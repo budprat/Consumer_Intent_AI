@@ -42,6 +42,8 @@ structlog>=23.2.0
 # Data visualization (for analysis)
 matplotlib>=3.8.0
 seaborn>=0.13.0
+# Transitive image dependency of matplotlib. 13.0.0 fixes GHSA-xcvg-w56q-r89m.
+pillow>=13.0.0
 
 # Development tools
 black>=23.10.0
